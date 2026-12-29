@@ -6,4 +6,4 @@ Average Orders of Arithmetic progression and Prime Number Theorem (Part I): This
 
 Euler Products and Dirichlet Series: This project is completed independently. The main reference is Montgomery and Vaughan chapter 1. 
 
-I survived this project on my beautiful [Spotify playlisthere](https://open.spotify.com/playlist/2mZCk3nJi8LZehbvMtJP6w?si=b03d13e8494c48ce) .
+I survived this project on my beautiful [Spotify playlist](https://open.spotify.com/playlist/2mZCk3nJi8LZehbvMtJP6w?si=b03d13e8494c48ce) .
